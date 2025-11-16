@@ -1,0 +1,10 @@
+32K	/home/rey/.local/share/gvfs-metadata/home-6ce55a27.log
+16K	/home/rey/mahasiswa/project_os/logs
+4.0K	/home/rey/snap/firefox/common/.mozilla/firefox/vs4gjtq4.default/logins.json
+4.0K	/home/rey/mahasiswa/project_os/logs/log3.txt
+4.0K	/home/rey/mahasiswa/project_os/logs/log2.txt
+4.0K	/home/rey/mahasiswa/project_os/logs/log1.txt
+4.0K	/home/rey/.config/lxqt/filedialog.conf
+4.0K	/home/rey/.cache/openbox/openbox.log
+4.0K	/home/rey/.bash_logout
+0	/home/rey/snap/firefox/common/.mozilla/firefox/Crash Reports/crash_helper_server.log
